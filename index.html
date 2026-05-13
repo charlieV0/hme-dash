@@ -22,7 +22,6 @@
     min-height: 100vh;
   }
 
-  /* STATUS BAR */
   .status-bar {
     display: -webkit-flex; display: flex;
     -webkit-justify-content: space-between; justify-content: space-between;
@@ -35,15 +34,10 @@
   }
   .status-bar .left, .status-bar .right { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; }
   .status-bar .right > * { margin-left: 18px; }
-  .battery {
-    display: inline-block; width: 22px; height: 10px;
-    border: 1px solid #0a0a0a;
-    position: relative; margin-left: 4px;
-  }
+  .battery { display: inline-block; width: 22px; height: 10px; border: 1px solid #0a0a0a; position: relative; margin-left: 4px; }
   .battery::after { content: ""; position: absolute; right: -3px; top: 2px; width: 2px; height: 4px; background: #0a0a0a; }
   .battery-fill { position: absolute; top: 1px; left: 1px; bottom: 1px; background: #0a0a0a; width: 80%; }
 
-  /* MASTHEAD — just the date */
   .masthead {
     text-align: center;
     border-bottom: 3px double #0a0a0a;
@@ -64,17 +58,13 @@
     margin-right: 12px;
   }
 
-  /* SECTIONS */
   .section { margin-bottom: 42px; }
   .section-title {
     font-family: "Vollkorn SC", "Vollkorn", serif;
-    font-weight: 600;
-    font-size: 12px;
-    letter-spacing: 5px;
-    text-transform: uppercase;
+    font-weight: 600; font-size: 12px;
+    letter-spacing: 5px; text-transform: uppercase;
     border-bottom: 1px solid #0a0a0a;
-    padding-bottom: 7px;
-    margin-bottom: 14px;
+    padding-bottom: 7px; margin-bottom: 14px;
     display: -webkit-flex; display: flex;
     -webkit-justify-content: space-between; justify-content: space-between;
     -webkit-align-items: baseline; align-items: baseline;
@@ -86,89 +76,35 @@
     color: #4a4a4a;
   }
 
-  /* EPHEMERIDE — today & tomorrow as two rows */
   .eph-table { font-size: 14px; }
-  .eph-row {
-    display: -webkit-flex; display: flex;
-    -webkit-align-items: center; align-items: center;
-    padding: 8px 0;
-  }
+  .eph-row { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; padding: 8px 0; }
   .eph-row + .eph-row { border-top: 1px solid #cfc8b8; }
-  .eph-day {
-    font-family: "Vollkorn SC", serif;
-    font-weight: 600;
-    font-size: 11px;
-    letter-spacing: 3px;
-    width: 60px;
-    -webkit-flex-shrink: 0; flex-shrink: 0;
-  }
-  .eph-cell {
-    -webkit-flex: 1; flex: 1;
-    font-style: italic;
-    line-height: 1.4;
-  }
-  .eph-cell .sym {
-    font-style: normal;
-    margin-right: 6px;
-    color: #0a0a0a;
-  }
-  .eph-cell .arrow {
-    font-style: normal;
-    margin: 0 6px;
-    color: #4a4a4a;
-  }
+  .eph-day { font-family: "Vollkorn SC", serif; font-weight: 600; font-size: 11px; letter-spacing: 3px; width: 60px; -webkit-flex-shrink: 0; flex-shrink: 0; }
+  .eph-cell { -webkit-flex: 1; flex: 1; font-style: italic; line-height: 1.4; }
+  .eph-cell .sym { font-style: normal; margin-right: 6px; color: #0a0a0a; }
+  .eph-cell .arrow { font-style: normal; margin: 0 6px; color: #4a4a4a; }
 
-  /* CLOCKS */
-  .clocks {
-    display: -webkit-flex; display: flex;
-    text-align: center;
-  }
+  .clocks { display: -webkit-flex; display: flex; text-align: center; }
   .clock { -webkit-flex: 1; flex: 1; padding: 6px 14px 10px; }
   .clock + .clock { border-left: 1px solid #0a0a0a; }
-  .clock-label {
-    font-family: "Vollkorn SC", serif;
-    font-size: 10px; font-weight: 600;
-    letter-spacing: 4px; text-transform: uppercase;
-    margin-bottom: 6px;
-  }
-  .clock-time {
-    font-weight: 500; font-size: 60px;
-    line-height: 1; letter-spacing: -1px;
-    -webkit-font-feature-settings: "tnum"; font-feature-settings: "tnum";
-  }
+  .clock-label { font-family: "Vollkorn SC", serif; font-size: 10px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 6px; }
+  .clock-time { font-weight: 500; font-size: 60px; line-height: 1; letter-spacing: -1px; -webkit-font-feature-settings: "tnum"; font-feature-settings: "tnum"; }
   .clock-time .colon { opacity: 0.4; }
   .clock-date { font-style: italic; font-size: 13px; margin-top: 5px; color: #2a2a2a; }
 
-  /* ROW: weather + news */
   .row { display: -webkit-flex; display: flex; }
   .col-weather { -webkit-flex: 0 0 40%; flex: 0 0 40%; padding-right: 40px; }
   .col-news { -webkit-flex: 1; flex: 1; padding-left: 40px; border-left: 1px solid #0a0a0a; }
 
-  /* WEATHER */
-  .weather-main {
-    display: -webkit-flex; display: flex;
-    -webkit-align-items: center; align-items: center;
-  }
-  .weather-icon {
-    -webkit-flex-shrink: 0; flex-shrink: 0;
-    width: 96px; height: 96px;
-    margin-right: 16px;
-  }
+  .weather-main { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; }
+  .weather-icon { -webkit-flex-shrink: 0; flex-shrink: 0; width: 96px; height: 96px; margin-right: 16px; }
   .weather-icon svg { display: block; width: 100%; height: 100%; }
   .weather-info { -webkit-flex: 1; flex: 1; }
-  .weather-temp {
-    font-weight: 500; font-size: 96px;
-    line-height: 0.95; letter-spacing: -3px;
-  }
-  .weather-desc {
-    font-style: italic; font-size: 18px;
-    margin-top: 4px; color: #1a1a1a;
-  }
+  .weather-temp { font-weight: 500; font-size: 96px; line-height: 0.95; letter-spacing: -3px; }
+  .weather-desc { font-style: italic; font-size: 18px; margin-top: 4px; color: #1a1a1a; }
 
-  /* FORECAST */
   .forecast {
-    margin-top: 18px;
-    padding: 12px 0;
+    margin-top: 18px; padding: 12px 0;
     border-top: 1px solid #0a0a0a;
     border-bottom: 1px solid #0a0a0a;
     display: -webkit-flex; display: flex;
@@ -177,41 +113,18 @@
   }
   .forecast-col { -webkit-flex: 1; flex: 1; padding: 0 4px; }
   .forecast-col + .forecast-col { border-left: 1px solid #aaaaaa; }
-  .forecast-time {
-    font-family: "Vollkorn SC", serif;
-    font-size: 9px; font-weight: 600; letter-spacing: 2px;
-  }
+  .forecast-time { font-family: "Vollkorn SC", serif; font-size: 9px; font-weight: 600; letter-spacing: 2px; }
   .forecast-icon { width: 32px; height: 32px; margin: 5px auto 3px; display: block; }
   .forecast-icon svg { display: block; width: 100%; height: 100%; }
   .forecast-temp { font-size: 24px; font-weight: 500; line-height: 1; }
   .forecast-cond { font-style: italic; font-size: 11px; color: #4a4a4a; margin-top: 3px; }
 
-  .weather-details {
-    margin-top: 16px;
-    font-style: italic; font-size: 14px;
-    line-height: 1.8;
-  }
-  .weather-details strong {
-    font-style: normal;
-    font-family: "Vollkorn SC", serif;
-    font-size: 9px; font-weight: 600; letter-spacing: 2px;
-    margin-right: 5px;
-  }
+  .weather-details { margin-top: 16px; font-style: italic; font-size: 14px; line-height: 1.8; }
+  .weather-details strong { font-style: normal; font-family: "Vollkorn SC", serif; font-size: 9px; font-weight: 600; letter-spacing: 2px; margin-right: 5px; }
 
-  /* NEWS */
-  .news-item {
-    padding: 10px 0;
-    border-bottom: 1px solid #cfc8b8;
-    display: -webkit-flex; display: flex;
-    -webkit-align-items: baseline; align-items: baseline;
-  }
+  .news-item { padding: 10px 0; border-bottom: 1px solid #cfc8b8; display: -webkit-flex; display: flex; -webkit-align-items: baseline; align-items: baseline; }
   .news-item:last-child { border-bottom: none; }
-  .news-time {
-    font-family: "Vollkorn SC", serif;
-    font-size: 11px; font-weight: 600; letter-spacing: 1px;
-    -webkit-flex: 0 0 46px; flex: 0 0 46px;
-    margin-right: 14px;
-  }
+  .news-time { font-family: "Vollkorn SC", serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; -webkit-flex: 0 0 46px; flex: 0 0 46px; margin-right: 14px; }
   .news-title { font-size: 15px; line-height: 1.4; -webkit-flex: 1; flex: 1; }
   .muted { font-style: italic; color: #4a4a4a; font-size: 14px; }
   .error { font-style: italic; color: #0a0a0a; font-size: 13px; }
@@ -302,13 +215,72 @@
    CONFIG
    ============================================================ */
 var USE_PLACEHOLDERS = false;
-var WEATHER_API_KEY  = 'f85931de2f11081647ee71dadc7f9a5e';
+var WEATHER_API_KEY  = 'REMPLACE_PAR_TA_CLE_OPENWEATHERMAP';
 var WEATHER_CITY     = 'Paris,FR';
-var NEWS_RSS_URL = 'https://fr.euronews.com/rss';
-var LAT = 48.8566, LNG = 2.3522; // Paris (pour calcul lever/coucher)
+var NEWS_RSS_URL     = 'https://fr.euronews.com/rss';
+var LAT = 48.8566, LNG = 2.3522;
 
 /* ============================================================
-   ICÔNES MÉTÉO (SVG, line drawing)
+   COMPAT iOS 9 — calcul manuel des fuseaux horaires & formatage
+   (iOS 9 Safari ne supporte pas l'option timeZone dans Intl)
+   ============================================================ */
+function pad(n) { return n < 10 ? '0' + n : '' + n; }
+
+var WEEKDAYS = ['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+var MONTHS   = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+
+function lastSundayOfMonth(y, m) {
+  var d = new Date(Date.UTC(y, m + 1, 0));
+  d.setUTCDate(d.getUTCDate() - d.getUTCDay());
+  return d;
+}
+function nthSundayOfMonth(y, m, n) {
+  var d = new Date(Date.UTC(y, m, 1));
+  while (d.getUTCDay() !== 0) d.setUTCDate(d.getUTCDate() + 1);
+  d.setUTCDate(d.getUTCDate() + (n - 1) * 7);
+  return d;
+}
+function getTZOffset(date, tz) {
+  var y = date.getUTCFullYear();
+  if (tz === 'Europe/Paris' || tz === 'Europe/London') {
+    var s = lastSundayOfMonth(y, 2); s.setUTCHours(1);
+    var e = lastSundayOfMonth(y, 9); e.setUTCHours(1);
+    var isDST = date >= s && date < e;
+    if (tz === 'Europe/Paris') return isDST ? 2 : 1;
+    return isDST ? 1 : 0;
+  }
+  if (tz === 'America/Los_Angeles') {
+    var s = nthSundayOfMonth(y, 2, 2); s.setUTCHours(10);
+    var e = nthSundayOfMonth(y, 10, 1); e.setUTCHours(9);
+    var isDST = date >= s && date < e;
+    return isDST ? -7 : -8;
+  }
+  return 0;
+}
+function shiftDate(d, offsetHours) {
+  return new Date(d.getTime() + offsetHours * 3600000);
+}
+function fmtTime(d, tz) {
+  var s = shiftDate(d, getTZOffset(d, tz));
+  return pad(s.getUTCHours()) + '<span class="colon">:</span>' + pad(s.getUTCMinutes());
+}
+function fmtTimeShort(d, tz) {
+  var s = shiftDate(d, getTZOffset(d, tz));
+  return pad(s.getUTCHours()) + ':' + pad(s.getUTCMinutes());
+}
+function fmtDate(d, tz) {
+  var s = shiftDate(d, getTZOffset(d, tz));
+  return WEEKDAYS[s.getUTCDay()] + ' ' + s.getUTCDate() + ' ' + MONTHS[s.getUTCMonth()] + ' ' + s.getUTCFullYear();
+}
+function buildMasthead(d) {
+  var s = shiftDate(d, getTZOffset(d, 'Europe/Paris'));
+  var w = WEEKDAYS[s.getUTCDay()];
+  return '<span class="day">' + w.charAt(0).toUpperCase() + w.slice(1) + '</span>' +
+         s.getUTCDate() + ' ' + MONTHS[s.getUTCMonth()].toUpperCase() + ' ' + s.getUTCFullYear();
+}
+
+/* ============================================================
+   ICÔNES MÉTÉO
    ============================================================ */
 function weatherIconSVG(code, size) {
   size = size || 64;
@@ -320,29 +292,16 @@ function weatherIconSVG(code, size) {
   var icons = {
     '01': isNight
       ? '<path d="M 44 14 A 22 22 0 1 0 44 50 A 17 17 0 1 1 44 14 Z"/>'
-      : '<circle cx="32" cy="32" r="10"/>'
-        + '<line x1="32" y1="8" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="56"/>'
-        + '<line x1="8" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="56" y2="32"/>'
-        + '<line x1="15" y1="15" x2="19" y2="19"/><line x1="45" y1="45" x2="49" y2="49"/>'
-        + '<line x1="49" y1="15" x2="45" y2="19"/><line x1="15" y1="49" x2="19" y2="45"/>',
+      : '<circle cx="32" cy="32" r="10"/><line x1="32" y1="8" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="56"/><line x1="8" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="56" y2="32"/><line x1="15" y1="15" x2="19" y2="19"/><line x1="45" y1="45" x2="49" y2="49"/><line x1="49" y1="15" x2="45" y2="19"/><line x1="15" y1="49" x2="19" y2="45"/>',
     '02': isNight
-      ? '<path d="M 26 12 A 12 12 0 1 0 26 32 A 9 9 0 1 1 26 12 Z"/>'
-        + '<path d="M 22 50 C 16 50, 16 42, 24 40 C 24 32, 36 32, 38 38 C 42 34, 54 36, 54 44 C 58 44, 58 50, 54 50 Z"/>'
-      : '<circle cx="22" cy="20" r="6"/>'
-        + '<line x1="22" y1="6" x2="22" y2="10"/><line x1="8" y1="20" x2="12" y2="20"/>'
-        + '<line x1="11" y1="9" x2="13" y2="11"/><line x1="33" y1="9" x2="31" y2="11"/>'
-        + '<line x1="22" y1="30" x2="22" y2="32"/>'
-        + '<path d="M 22 50 C 16 50, 16 42, 24 40 C 24 32, 36 32, 38 38 C 42 34, 54 36, 54 44 C 58 44, 58 50, 54 50 Z"/>',
+      ? '<path d="M 26 12 A 12 12 0 1 0 26 32 A 9 9 0 1 1 26 12 Z"/><path d="M 22 50 C 16 50, 16 42, 24 40 C 24 32, 36 32, 38 38 C 42 34, 54 36, 54 44 C 58 44, 58 50, 54 50 Z"/>'
+      : '<circle cx="22" cy="20" r="6"/><line x1="22" y1="6" x2="22" y2="10"/><line x1="8" y1="20" x2="12" y2="20"/><line x1="11" y1="9" x2="13" y2="11"/><line x1="33" y1="9" x2="31" y2="11"/><line x1="22" y1="30" x2="22" y2="32"/><path d="M 22 50 C 16 50, 16 42, 24 40 C 24 32, 36 32, 38 38 C 42 34, 54 36, 54 44 C 58 44, 58 50, 54 50 Z"/>',
     '03': CLOUD,
-    '04': '<path d="M 8 28 C 4 28, 4 20, 12 20 C 12 12, 26 12, 28 20 C 32 16, 42 18, 42 26 C 48 26, 48 30, 42 30 L 8 30 Z"/>'
-        + '<path d="M 18 50 C 12 50, 12 42, 20 40 C 20 32, 36 32, 38 40 C 44 38, 56 40, 56 46 C 60 46, 60 50, 56 50 Z"/>',
+    '04': '<path d="M 8 28 C 4 28, 4 20, 12 20 C 12 12, 26 12, 28 20 C 32 16, 42 18, 42 26 C 48 26, 48 30, 42 30 L 8 30 Z"/><path d="M 18 50 C 12 50, 12 42, 20 40 C 20 32, 36 32, 38 40 C 44 38, 56 40, 56 46 C 60 46, 60 50, 56 50 Z"/>',
     '09': CLOUD + '<line x1="18" y1="44" x2="16" y2="54"/><line x1="26" y1="44" x2="24" y2="54"/><line x1="34" y1="44" x2="32" y2="54"/><line x1="42" y1="44" x2="40" y2="54"/><line x1="50" y1="44" x2="48" y2="54"/>',
     '10': CLOUD + '<line x1="22" y1="44" x2="20" y2="54"/><line x1="32" y1="44" x2="30" y2="54"/><line x1="42" y1="44" x2="40" y2="54"/>',
     '11': CLOUD + '<polyline points="34,42 26,52 32,52 26,60"/>',
-    '13': CLOUD
-        + '<g transform="translate(20,50)"><line x1="-3" y1="0" x2="3" y2="0"/><line x1="0" y1="-3" x2="0" y2="3"/><line x1="-2" y1="-2" x2="2" y2="2"/><line x1="-2" y1="2" x2="2" y2="-2"/></g>'
-        + '<g transform="translate(32,54)"><line x1="-3" y1="0" x2="3" y2="0"/><line x1="0" y1="-3" x2="0" y2="3"/><line x1="-2" y1="-2" x2="2" y2="2"/><line x1="-2" y1="2" x2="2" y2="-2"/></g>'
-        + '<g transform="translate(44,50)"><line x1="-3" y1="0" x2="3" y2="0"/><line x1="0" y1="-3" x2="0" y2="3"/><line x1="-2" y1="-2" x2="2" y2="2"/><line x1="-2" y1="2" x2="2" y2="-2"/></g>',
+    '13': CLOUD + '<g transform="translate(20,50)"><line x1="-3" y1="0" x2="3" y2="0"/><line x1="0" y1="-3" x2="0" y2="3"/><line x1="-2" y1="-2" x2="2" y2="2"/><line x1="-2" y1="2" x2="2" y2="-2"/></g><g transform="translate(32,54)"><line x1="-3" y1="0" x2="3" y2="0"/><line x1="0" y1="-3" x2="0" y2="3"/><line x1="-2" y1="-2" x2="2" y2="2"/><line x1="-2" y1="2" x2="2" y2="-2"/></g><g transform="translate(44,50)"><line x1="-3" y1="0" x2="3" y2="0"/><line x1="0" y1="-3" x2="0" y2="3"/><line x1="-2" y1="-2" x2="2" y2="2"/><line x1="-2" y1="2" x2="2" y2="-2"/></g>',
     '50': '<line x1="10" y1="18" x2="54" y2="18"/><line x1="14" y1="28" x2="50" y2="28"/><line x1="8" y1="38" x2="56" y2="38"/><line x1="14" y1="48" x2="50" y2="48"/>'
   };
   var body = icons[base] || icons['03'];
@@ -351,8 +310,6 @@ function weatherIconSVG(code, size) {
 
 /* ============================================================
    CALCUL LEVER / COUCHER DU SOLEIL
-   Algorithme NOAA simplifié avec équation du temps
-   Précision: ~1-2 min pour Paris
    ============================================================ */
 function calcSunTimes(date, lat, lng){
   var rad = Math.PI / 180;
@@ -361,23 +318,20 @@ function calcSunTimes(date, lat, lng){
   var dateUTC = Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate());
   var n = Math.round((dateUTC - startUTC) / 86400000);
   var B = (360/365) * (n - 81) * rad;
-  var EoT = 9.87 * Math.sin(2*B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B); // minutes
+  var EoT = 9.87 * Math.sin(2*B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B);
   var decl = 23.44 * Math.sin(B);
   var cosH = (Math.sin(-0.83 * rad) - Math.sin(lat * rad) * Math.sin(decl * rad))
            / (Math.cos(lat * rad) * Math.cos(decl * rad));
   if (cosH > 1 || cosH < -1) return null;
-  var H = Math.acos(cosH) * deg; // degrees
-  var solarNoonUTC = 12 - lng / 15 - EoT / 60; // hours
-  var sunriseUTC = solarNoonUTC - H / 15;
-  var sunsetUTC  = solarNoonUTC + H / 15;
-  var sunriseDate = new Date(dateUTC + sunriseUTC * 3600000);
-  var sunsetDate  = new Date(dateUTC + sunsetUTC  * 3600000);
-  var fmt = function(d){ return d.toLocaleTimeString('fr-FR', {timeZone:'Europe/Paris', hour:'2-digit', minute:'2-digit', hour12:false}); };
-  return { sunrise: fmt(sunriseDate), sunset: fmt(sunsetDate) };
+  var H = Math.acos(cosH) * deg;
+  var solarNoonUTC = 12 - lng / 15 - EoT / 60;
+  var sunriseDate = new Date(dateUTC + (solarNoonUTC - H / 15) * 3600000);
+  var sunsetDate  = new Date(dateUTC + (solarNoonUTC + H / 15) * 3600000);
+  return { sunrise: fmtTimeShort(sunriseDate, 'Europe/Paris'), sunset: fmtTimeShort(sunsetDate, 'Europe/Paris') };
 }
 
 /* ============================================================
-   CALENDRIER DES SAINTS
+   SAINTS / LUNE / SEMAINE
    ============================================================ */
 var SAINTS = [
 "Jour de l'An|Basile|Geneviève|Odilon|Édouard|Mélaine|Raymond|Lucien|Alix|Guillaume|Paulin|Tatiana|Yvette|Nina|Rémi|Marcel|Roseline|Prisca|Marius|Sébastien|Agnès|Vincent|Barnard|Fr. de Sales|C. de S. Paul|Paule|Angèle|Th. d'Aquin|Gildas|Martine|Marcelle".split("|"),
@@ -393,50 +347,49 @@ var SAINTS = [
 "Toussaint|Défunts|Hubert|Charles B.|Sylvie|Bertille|Carine|Geoffroy|Théodore|Léon|Armistice|Christian|Brice|Sidoine|Albert|Marguerite|Élisabeth|Aude|Tanguy|Edmond|Prés. de N.-D.|Cécile|Clément|Flora|Cath. Lab.|Delphine|Séverin|Jacq. de la M.|Saturnin|André".split("|"),
 "Florence|Viviane|Fr.-Xavier|Barbara|Gérald|Nicolas|Ambroise|Imm. Conc.|P. Fourier|Romaric|Daniel|J. de la Croix|Lucie|Odile|Ninon|Alice|Gaël|Gatien|Urbain|Abraham|Pierre Cm.|F.-X. Cabrini|Armand|Adèle|Noël|Étienne|Jean apôtre|Innocents|David|Roger|Sylvestre".split("|")
 ];
-function getSaint(d){return SAINTS[d.getMonth()][d.getDate()-1]||"—";}
-function getMoonPhase(date){var ref=Date.UTC(2000,0,6,18,14,0);var s=29.530588853*86400*1000;var f=(((date.getTime()-ref)%s)+s)%s/s;
-  if(f<0.03||f>=0.97)return "Nouvelle lune";if(f<0.22)return "Premier croissant";if(f<0.28)return "Premier quartier";
-  if(f<0.47)return "Gibbeuse croissante";if(f<0.53)return "Pleine lune";if(f<0.72)return "Gibbeuse décroissante";
-  if(f<0.78)return "Dernier quartier";return "Dernier croissant";}
-function getISOWeek(date){var d=new Date(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate()));var day=d.getUTCDay()||7;d.setUTCDate(d.getUTCDate()+4-day);return Math.ceil(((d-new Date(Date.UTC(d.getUTCFullYear(),0,1)))/86400000+1)/7);}
-
-function fmtTime(d,tz){try{var s=d.toLocaleTimeString('fr-FR',{timeZone:tz,hour:'2-digit',minute:'2-digit',hour12:false});var p=s.split(':');return p[0]+'<span class="colon">:</span>'+p[1];}catch(e){return '--<span class="colon">:</span>--';}}
-function fmtDate(d,tz){try{return d.toLocaleDateString('fr-FR',{timeZone:tz,weekday:'long',day:'numeric',month:'long'});}catch(e){return '';}}
-function fmtTimeShort(d,tz){try{return d.toLocaleTimeString('fr-FR',{timeZone:tz,hour:'2-digit',minute:'2-digit',hour12:false});}catch(e){return '--:--';}}
-
-/* MASTHEAD : date du jour, format "Lundi 11 MAI MMXXVI" */
-var ROMAN = function(num){
-  var rn = [['M',1000],['CM',900],['D',500],['CD',400],['C',100],['XC',90],['L',50],['XL',40],['X',10],['IX',9],['V',5],['IV',4],['I',1]];
-  var out = '';
-  for (var i=0; i<rn.length; i++){ while(num >= rn[i][1]){ out += rn[i][0]; num -= rn[i][1]; } }
-  return out;
-};
-function buildMasthead(d){
-  var weekday = d.toLocaleDateString('fr-FR',{weekday:'long', timeZone:'Europe/Paris'});
-  var day = d.toLocaleDateString('fr-FR',{day:'numeric', timeZone:'Europe/Paris'});
-  var month = d.toLocaleDateString('fr-FR',{month:'long', timeZone:'Europe/Paris'}).toUpperCase();
-  var year = d.toLocaleDateString('fr-FR',{year:'numeric', timeZone:'Europe/Paris'});
-  return '<span class="day">' + weekday.charAt(0).toUpperCase()+weekday.slice(1) + '</span>' + day + ' ' + month + ' ' + year;
+function getSaint(d){
+  var s = shiftDate(d, getTZOffset(d, 'Europe/Paris'));
+  return SAINTS[s.getUTCMonth()][s.getUTCDate()-1] || "—";
+}
+function getMoonPhase(date){
+  var ref = Date.UTC(2000,0,6,18,14,0); var s = 29.530588853*86400*1000;
+  var f = (((date.getTime()-ref)%s)+s)%s/s;
+  if(f<0.03||f>=0.97)return "Nouvelle lune";
+  if(f<0.22)return "Premier croissant"; if(f<0.28)return "Premier quartier";
+  if(f<0.47)return "Gibbeuse croissante"; if(f<0.53)return "Pleine lune";
+  if(f<0.72)return "Gibbeuse décroissante"; if(f<0.78)return "Dernier quartier";
+  return "Dernier croissant";
+}
+function getISOWeek(date){
+  var s = shiftDate(date, getTZOffset(date, 'Europe/Paris'));
+  var d = new Date(Date.UTC(s.getUTCFullYear(), s.getUTCMonth(), s.getUTCDate()));
+  var day = d.getUTCDay()||7; d.setUTCDate(d.getUTCDate()+4-day);
+  return Math.ceil(((d - new Date(Date.UTC(d.getUTCFullYear(),0,1)))/86400000+1)/7);
 }
 
+/* ============================================================
+   HORLOGES + MASTHEAD
+   ============================================================ */
 function updateClocks(){
-  var n=new Date();
-  document.getElementById('time-paris').innerHTML=fmtTime(n,'Europe/Paris');
-  document.getElementById('date-paris').textContent=fmtDate(n,'Europe/Paris');
-  document.getElementById('time-london').innerHTML=fmtTime(n,'Europe/London');
-  document.getElementById('date-london').textContent=fmtDate(n,'Europe/London');
-  document.getElementById('time-la').innerHTML=fmtTime(n,'America/Los_Angeles');
-  document.getElementById('date-la').textContent=fmtDate(n,'America/Los_Angeles');
+  var n = new Date();
+  document.getElementById('time-paris').innerHTML  = fmtTime(n,'Europe/Paris');
+  document.getElementById('date-paris').textContent = fmtDate(n,'Europe/Paris');
+  document.getElementById('time-london').innerHTML = fmtTime(n,'Europe/London');
+  document.getElementById('date-london').textContent = fmtDate(n,'Europe/London');
+  document.getElementById('time-la').innerHTML     = fmtTime(n,'America/Los_Angeles');
+  document.getElementById('date-la').textContent   = fmtDate(n,'America/Los_Angeles');
   document.getElementById('masthead-date').innerHTML = buildMasthead(n);
   document.getElementById('masthead-week').textContent = 'SEM ' + getISOWeek(n);
   document.getElementById('masthead-clock').textContent = fmtTimeShort(n,'Europe/Paris');
 }
-updateClocks(); setInterval(updateClocks,1000);
+updateClocks(); setInterval(updateClocks, 1000);
 
-/* ÉPHÉMÉRIDE : aujourd'hui + demain. Lever/coucher calculés localement. */
+/* ============================================================
+   ÉPHÉMÉRIDE
+   ============================================================ */
 function updateEph(){
   var today = new Date();
-  var tomorrow = new Date(today.getTime() + 24*3600*1000);
+  var tomorrow = new Date(today.getTime() + 24*3600000);
   var sToday = calcSunTimes(today, LAT, LNG);
   var sTom   = calcSunTimes(tomorrow, LAT, LNG);
   if (sToday){
@@ -452,9 +405,11 @@ function updateEph(){
   document.getElementById('eph-saint-today').textContent    = getSaint(today);
   document.getElementById('eph-saint-tomorrow').textContent = getSaint(tomorrow);
 }
-updateEph(); setInterval(updateEph, 60*60*1000); // rafraîchit chaque heure (suffit largement)
+updateEph(); setInterval(updateEph, 3600000);
 
-/* MÉTÉO */
+/* ============================================================
+   MÉTÉO
+   ============================================================ */
 function showCurrent(t, desc, f, h, w, icon){
   document.getElementById('weather-temp').innerHTML = t + '°';
   document.getElementById('weather-desc').textContent = desc;
@@ -466,12 +421,7 @@ function showForecast(items){
   var html = '';
   for(var i=0;i<4;i++){
     var it = items[i] || {time:'—', temp:'—', cond:'—', icon:''};
-    html += '<div class="forecast-col">' +
-              '<div class="forecast-time">'+it.time+'</div>' +
-              '<div class="forecast-icon">'+weatherIconSVG(it.icon, 32)+'</div>' +
-              '<div class="forecast-temp">'+it.temp+'°</div>' +
-              '<div class="forecast-cond">'+it.cond+'</div>' +
-            '</div>';
+    html += '<div class="forecast-col"><div class="forecast-time">'+it.time+'</div><div class="forecast-icon">'+weatherIconSVG(it.icon, 32)+'</div><div class="forecast-temp">'+it.temp+'°</div><div class="forecast-cond">'+it.cond+'</div></div>';
   }
   document.getElementById('forecast').innerHTML = html;
 }
@@ -487,99 +437,105 @@ function fetchWeather(){
     ]);
     return;
   }
-  if(!WEATHER_API_KEY||WEATHER_API_KEY.indexOf('METTEZ')===0){document.getElementById('weather-desc').textContent='clé API manquante';return;}
-  var u='https://api.openweathermap.org/data/2.5/weather?q='+encodeURIComponent(WEATHER_CITY)+'&units=metric&lang=fr&appid='+WEATHER_API_KEY;
-  var x=new XMLHttpRequest();x.open('GET',u,true);
-  x.onload=function(){if(x.status===200){try{var d=JSON.parse(x.responseText);
-    showCurrent(Math.round(d.main.temp), d.weather[0].description, Math.round(d.main.feels_like), d.main.humidity, Math.round(d.wind.speed*3.6), d.weather[0].icon);
-  }catch(e){}}};
-  x.send();
-  var u2='https://api.openweathermap.org/data/2.5/forecast?q='+encodeURIComponent(WEATHER_CITY)+'&units=metric&lang=fr&cnt=5&appid='+WEATHER_API_KEY;
-  var x2=new XMLHttpRequest();x2.open('GET',u2,true);
-  x2.onload=function(){if(x2.status===200){try{var d=JSON.parse(x2.responseText);var items=[];
-    for(var i=0;i<4&&i<d.list.length;i++){var s=d.list[i+1]||d.list[i];var t=new Date(s.dt*1000);
-      items.push({
-        time: t.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Europe/Paris'}).replace(':','h'),
-        temp: Math.round(s.main.temp),
-        cond: s.weather[0].description,
-        icon: s.weather[0].icon
-      });
+  if(!WEATHER_API_KEY || WEATHER_API_KEY.indexOf('REMPLACE') === 0){
+    document.getElementById('weather-desc').textContent = 'clé API manquante';
+    return;
+  }
+  var u = 'https://api.openweathermap.org/data/2.5/weather?q='+encodeURIComponent(WEATHER_CITY)+'&units=metric&lang=fr&appid='+WEATHER_API_KEY;
+  var x = new XMLHttpRequest(); x.open('GET', u, true);
+  x.onload = function(){
+    if (x.status === 200) {
+      try {
+        var d = JSON.parse(x.responseText);
+        showCurrent(Math.round(d.main.temp), d.weather[0].description, Math.round(d.main.feels_like), d.main.humidity, Math.round(d.wind.speed*3.6), d.weather[0].icon);
+      } catch(e) {
+        document.getElementById('weather-desc').textContent = 'erreur de lecture';
+      }
+    } else {
+      document.getElementById('weather-desc').textContent = 'service indisponible';
     }
-    showForecast(items);
-  }catch(e){}}};
+  };
+  x.onerror = function(){ document.getElementById('weather-desc').textContent = 'pas de réseau'; };
+  x.send();
+
+  var u2 = 'https://api.openweathermap.org/data/2.5/forecast?q='+encodeURIComponent(WEATHER_CITY)+'&units=metric&lang=fr&cnt=5&appid='+WEATHER_API_KEY;
+  var x2 = new XMLHttpRequest(); x2.open('GET', u2, true);
+  x2.onload = function(){
+    if (x2.status === 200) {
+      try {
+        var d = JSON.parse(x2.responseText);
+        var items = [];
+        for (var i = 0; i < 4 && i < d.list.length; i++) {
+          var slot = d.list[i+1] || d.list[i];
+          var t = new Date(slot.dt * 1000);
+          var st = shiftDate(t, getTZOffset(t, 'Europe/Paris'));
+          items.push({
+            time: pad(st.getUTCHours()) + 'h',
+            temp: Math.round(slot.main.temp),
+            cond: slot.weather[0].description,
+            icon: slot.weather[0].icon
+          });
+        }
+        showForecast(items);
+      } catch(e) {}
+    }
+  };
   x2.send();
 }
-fetchWeather(); setInterval(fetchWeather,10*60*1000);
+fetchWeather(); setInterval(fetchWeather, 10*60*1000);
 
-/* ACTUALITÉS */
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
-function renderNews(items){var box=document.getElementById('news-list');
-  if(!items.length){box.innerHTML='<div class="muted">Aucune actualité dans les 12 dernières heures.</div>';return;}
-  var html=''; for(var j=0;j<Math.min(items.length,7);j++){var t=items[j].d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
-    html+='<div class="news-item"><div class="news-time">'+t+'</div><div class="news-title">'+escapeHtml(items[j].t)+'</div></div>';}
-  box.innerHTML=html;}
 /* ============================================================
-   ACTUALITÉS — version robuste avec cascade de proxies
-   Source : Euronews FR
-   Si un proxy tombe, le suivant prend le relais automatiquement
+   ACTUALITÉS — cascade de proxies
    ============================================================ */
-
-// Liste des proxies CORS, essayés dans l'ordre
 var NEWS_PROXIES = [
   function(url) { return 'https://corsproxy.io/?' + encodeURIComponent(url); },
   function(url) { return 'https://api.allorigins.win/raw?url=' + encodeURIComponent(url); },
   function(url) { return 'https://api.codetabs.com/v1/proxy?quest=' + url; }
 ];
 
-function fetchViaProxies(url, proxyIndex, onSuccess, onError) {
-  if (proxyIndex >= NEWS_PROXIES.length) { onError(); return; }
-  var proxyUrl = NEWS_PROXIES[proxyIndex](url);
+function fetchViaProxies(url, idx, onSuccess, onError){
+  if (idx >= NEWS_PROXIES.length) { onError(); return; }
+  var proxyUrl = NEWS_PROXIES[idx](url);
   var xhr = new XMLHttpRequest();
   xhr.open('GET', proxyUrl, true);
-  xhr.timeout = 8000; // 8 sec max par proxy
-  xhr.onload = function() {
+  xhr.timeout = 8000;
+  xhr.onload = function(){
     if (xhr.status === 200 && xhr.responseText && xhr.responseText.indexOf('<') === 0) {
       onSuccess(xhr.responseText);
     } else {
-      fetchViaProxies(url, proxyIndex + 1, onSuccess, onError);
+      fetchViaProxies(url, idx + 1, onSuccess, onError);
     }
   };
-  xhr.onerror   = function() { fetchViaProxies(url, proxyIndex + 1, onSuccess, onError); };
-  xhr.ontimeout = function() { fetchViaProxies(url, proxyIndex + 1, onSuccess, onError); };
+  xhr.onerror   = function(){ fetchViaProxies(url, idx + 1, onSuccess, onError); };
+  xhr.ontimeout = function(){ fetchViaProxies(url, idx + 1, onSuccess, onError); };
   xhr.send();
 }
-
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
-
 function renderNews(items){
   var box = document.getElementById('news-list');
   if (!items.length) { box.innerHTML = '<div class="muted">Aucune actualité dans les 12 dernières heures.</div>'; return; }
   var html = '';
-  for (var j = 0; j < Math.min(items.length, 7); j++) {
-    var t = items[j].d.toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'});
+  for (var j = 0; j < Math.min(items.length, 7); j++){
+    var s = shiftDate(items[j].d, getTZOffset(items[j].d, 'Europe/Paris'));
+    var t = pad(s.getUTCHours()) + ':' + pad(s.getUTCMinutes());
     html += '<div class="news-item"><div class="news-time">'+t+'</div><div class="news-title">'+escapeHtml(items[j].t)+'</div></div>';
   }
   box.innerHTML = html;
 }
-
-function parseRSS(xmlText) {
-  var parser = new DOMParser();
-  var doc = parser.parseFromString(xmlText, 'text/xml');
+function parseRSS(xml){
+  var doc = new DOMParser().parseFromString(xml, 'text/xml');
   var entries = doc.getElementsByTagName('item');
   var cutoff = new Date(Date.now() - 12 * 3600000);
   var items = [];
-  for (var i = 0; i < entries.length; i++) {
-    var titleNode = entries[i].getElementsByTagName('title')[0];
-    var dateNode  = entries[i].getElementsByTagName('pubDate')[0];
-    if (!titleNode || !dateNode) continue;
-    var p = new Date(dateNode.textContent);
-    if (!isNaN(p.getTime()) && p > cutoff) {
-      items.push({d: p, t: titleNode.textContent.trim()});
-    }
+  for (var i = 0; i < entries.length; i++){
+    var tN = entries[i].getElementsByTagName('title')[0];
+    var dN = entries[i].getElementsByTagName('pubDate')[0];
+    if (!tN || !dN) continue;
+    var p = new Date(dN.textContent);
+    if (!isNaN(p.getTime()) && p > cutoff) items.push({d:p, t:tN.textContent.trim()});
   }
   return items;
 }
-
 function fetchNews(){
   if (USE_PLACEHOLDERS) {
     var n = Date.now();
@@ -592,30 +548,15 @@ function fetchNews(){
       {m:462, t:'Sciences : une étude majeure sur les courants océaniques publiée dans Nature'},
       {m:605, t:'International : reprise des négociations à Genève sur le climat'}
     ];
-    var items = [];
-    for (var i = 0; i < s.length; i++) items.push({d: new Date(n - s[i].m * 60000), t: s[i].t});
-    renderNews(items);
-    return;
+    var items = []; for (var i = 0; i < s.length; i++) items.push({d:new Date(n - s[i].m * 60000), t:s[i].t});
+    renderNews(items); return;
   }
-
-  fetchViaProxies(
-    NEWS_RSS_URL,
-    0,
-    function(xml) {
-      try {
-        renderNews(parseRSS(xml));
-      } catch (e) {
-        document.getElementById('news-list').innerHTML = '<div class="error">Erreur de lecture</div>';
-      }
-    },
-    function() {
-      document.getElementById('news-list').innerHTML = '<div class="error">Aucun service disponible pour le moment</div>';
-    }
+  fetchViaProxies(NEWS_RSS_URL, 0,
+    function(xml){ try { renderNews(parseRSS(xml)); } catch(e){ document.getElementById('news-list').innerHTML = '<div class="error">Erreur de lecture</div>'; } },
+    function(){ document.getElementById('news-list').innerHTML = '<div class="error">Aucun service disponible</div>'; }
   );
 }
-
-fetchNews();
-setInterval(fetchNews, 5 * 60 * 1000);
+fetchNews(); setInterval(fetchNews, 5*60*1000);
 </script>
 </body>
 </html>
