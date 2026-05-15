@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
@@ -22,123 +23,100 @@
     min-height: 100vh;
   }
 
-  .status-bar {
-    display: -webkit-flex; display: flex;
-    -webkit-justify-content: space-between; justify-content: space-between;
-    -webkit-align-items: center; align-items: center;
-    font-family: -apple-system, sans-serif;
-    font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; font-weight: 600;
-    padding-bottom: 10px;
-    border-bottom: 1px solid #0a0a0a;
-    margin-bottom: 6px;
-  }
-  .status-bar .left, .status-bar .right { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; }
-  .status-bar .right > * { margin-left: 18px; }
-  .battery { display: inline-block; width: 22px; height: 10px; border: 1px solid #0a0a0a; position: relative; margin-left: 4px; }
-  .battery::after { content: ""; position: absolute; right: -3px; top: 2px; width: 2px; height: 4px; background: #0a0a0a; }
-  .battery-fill { position: absolute; top: 1px; left: 1px; bottom: 1px; background: #0a0a0a; width: 80%; }
+.masthead {
+text-align: center;
+border-bottom: 3px double #0a0a0a;
+padding: 22px 0 22px;
+margin-bottom: 32px;
+}
+.masthead-date {
+font-family: “Vollkorn SC”, “Vollkorn”, serif;
+font-weight: 600;
+font-size: 32px;
+letter-spacing: 8px;
+}
+.masthead-date .day {
+font-family: “Vollkorn”, serif;
+font-style: italic;
+font-weight: 400;
+letter-spacing: 1px;
+margin-right: 12px;
+}
 
-  .masthead {
-    text-align: center;
-    border-bottom: 3px double #0a0a0a;
-    padding: 22px 0 22px;
-    margin-bottom: 32px;
-  }
-  .masthead-date {
-    font-family: "Vollkorn SC", "Vollkorn", serif;
-    font-weight: 600;
-    font-size: 32px;
-    letter-spacing: 8px;
-  }
-  .masthead-date .day {
-    font-family: "Vollkorn", serif;
-    font-style: italic;
-    font-weight: 400;
-    letter-spacing: 1px;
-    margin-right: 12px;
-  }
+.section { margin-bottom: 42px; }
+.section-title {
+font-family: “Vollkorn SC”, “Vollkorn”, serif;
+font-weight: 600; font-size: 12px;
+letter-spacing: 5px; text-transform: uppercase;
+border-bottom: 1px solid #0a0a0a;
+padding-bottom: 7px; margin-bottom: 14px;
+display: -webkit-flex; display: flex;
+-webkit-justify-content: space-between; justify-content: space-between;
+-webkit-align-items: baseline; align-items: baseline;
+}
+.section-title .meta {
+font-family: “Vollkorn”, serif;
+font-style: italic; font-weight: 400;
+font-size: 12px; letter-spacing: 1px; text-transform: none;
+color: #4a4a4a;
+}
 
-  .section { margin-bottom: 42px; }
-  .section-title {
-    font-family: "Vollkorn SC", "Vollkorn", serif;
-    font-weight: 600; font-size: 12px;
-    letter-spacing: 5px; text-transform: uppercase;
-    border-bottom: 1px solid #0a0a0a;
-    padding-bottom: 7px; margin-bottom: 14px;
-    display: -webkit-flex; display: flex;
-    -webkit-justify-content: space-between; justify-content: space-between;
-    -webkit-align-items: baseline; align-items: baseline;
-  }
-  .section-title .meta {
-    font-family: "Vollkorn", serif;
-    font-style: italic; font-weight: 400;
-    font-size: 12px; letter-spacing: 1px; text-transform: none;
-    color: #4a4a4a;
-  }
+.eph-table { font-size: 14px; }
+.eph-row { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; padding: 8px 0; }
+.eph-row + .eph-row { border-top: 1px solid #cfc8b8; }
+.eph-day { font-family: “Vollkorn SC”, serif; font-weight: 600; font-size: 11px; letter-spacing: 3px; width: 60px; -webkit-flex-shrink: 0; flex-shrink: 0; }
+.eph-cell { -webkit-flex: 1; flex: 1; font-style: italic; line-height: 1.4; }
+.eph-cell .sym { font-style: normal; margin-right: 6px; color: #0a0a0a; }
+.eph-cell .arrow { font-style: normal; margin: 0 6px; color: #4a4a4a; }
 
-  .eph-table { font-size: 14px; }
-  .eph-row { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; padding: 8px 0; }
-  .eph-row + .eph-row { border-top: 1px solid #cfc8b8; }
-  .eph-day { font-family: "Vollkorn SC", serif; font-weight: 600; font-size: 11px; letter-spacing: 3px; width: 60px; -webkit-flex-shrink: 0; flex-shrink: 0; }
-  .eph-cell { -webkit-flex: 1; flex: 1; font-style: italic; line-height: 1.4; }
-  .eph-cell .sym { font-style: normal; margin-right: 6px; color: #0a0a0a; }
-  .eph-cell .arrow { font-style: normal; margin: 0 6px; color: #4a4a4a; }
+.clocks { display: -webkit-flex; display: flex; text-align: center; }
+.clock { -webkit-flex: 1; flex: 1; padding: 6px 14px 10px; }
+.clock + .clock { border-left: 1px solid #0a0a0a; }
+.clock-label { font-family: “Vollkorn SC”, serif; font-size: 10px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 6px; }
+.clock-time { font-weight: 500; font-size: 60px; line-height: 1; letter-spacing: -1px; -webkit-font-feature-settings: “tnum”; font-feature-settings: “tnum”; }
+.clock-time .colon { opacity: 0.4; }
+.clock-date { font-style: italic; font-size: 13px; margin-top: 5px; color: #2a2a2a; }
 
-  .clocks { display: -webkit-flex; display: flex; text-align: center; }
-  .clock { -webkit-flex: 1; flex: 1; padding: 6px 14px 10px; }
-  .clock + .clock { border-left: 1px solid #0a0a0a; }
-  .clock-label { font-family: "Vollkorn SC", serif; font-size: 10px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 6px; }
-  .clock-time { font-weight: 500; font-size: 60px; line-height: 1; letter-spacing: -1px; -webkit-font-feature-settings: "tnum"; font-feature-settings: "tnum"; }
-  .clock-time .colon { opacity: 0.4; }
-  .clock-date { font-style: italic; font-size: 13px; margin-top: 5px; color: #2a2a2a; }
+.row { display: -webkit-flex; display: flex; }
+.col-weather { -webkit-flex: 0 0 40%; flex: 0 0 40%; padding-right: 40px; }
+.col-news { -webkit-flex: 1; flex: 1; padding-left: 40px; border-left: 1px solid #0a0a0a; }
 
-  .row { display: -webkit-flex; display: flex; }
-  .col-weather { -webkit-flex: 0 0 40%; flex: 0 0 40%; padding-right: 40px; }
-  .col-news { -webkit-flex: 1; flex: 1; padding-left: 40px; border-left: 1px solid #0a0a0a; }
+.weather-main { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; }
+.weather-icon { -webkit-flex-shrink: 0; flex-shrink: 0; width: 96px; height: 96px; margin-right: 16px; }
+.weather-icon svg { display: block; width: 100%; height: 100%; }
+.weather-info { -webkit-flex: 1; flex: 1; }
+.weather-temp { font-weight: 500; font-size: 96px; line-height: 0.95; letter-spacing: -3px; }
+.weather-desc { font-style: italic; font-size: 18px; margin-top: 4px; color: #1a1a1a; }
 
-  .weather-main { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; }
-  .weather-icon { -webkit-flex-shrink: 0; flex-shrink: 0; width: 96px; height: 96px; margin-right: 16px; }
-  .weather-icon svg { display: block; width: 100%; height: 100%; }
-  .weather-info { -webkit-flex: 1; flex: 1; }
-  .weather-temp { font-weight: 500; font-size: 96px; line-height: 0.95; letter-spacing: -3px; }
-  .weather-desc { font-style: italic; font-size: 18px; margin-top: 4px; color: #1a1a1a; }
+.forecast {
+margin-top: 18px; padding: 12px 0;
+border-top: 1px solid #0a0a0a;
+border-bottom: 1px solid #0a0a0a;
+display: -webkit-flex; display: flex;
+-webkit-justify-content: space-between; justify-content: space-between;
+text-align: center;
+}
+.forecast-col { -webkit-flex: 1; flex: 1; padding: 0 4px; }
+.forecast-col + .forecast-col { border-left: 1px solid #aaaaaa; }
+.forecast-time { font-family: “Vollkorn SC”, serif; font-size: 9px; font-weight: 600; letter-spacing: 2px; }
+.forecast-icon { width: 32px; height: 32px; margin: 5px auto 3px; display: block; }
+.forecast-icon svg { display: block; width: 100%; height: 100%; }
+.forecast-temp { font-size: 24px; font-weight: 500; line-height: 1; }
+.forecast-cond { font-style: italic; font-size: 11px; color: #4a4a4a; margin-top: 3px; }
 
-  .forecast {
-    margin-top: 18px; padding: 12px 0;
-    border-top: 1px solid #0a0a0a;
-    border-bottom: 1px solid #0a0a0a;
-    display: -webkit-flex; display: flex;
-    -webkit-justify-content: space-between; justify-content: space-between;
-    text-align: center;
-  }
-  .forecast-col { -webkit-flex: 1; flex: 1; padding: 0 4px; }
-  .forecast-col + .forecast-col { border-left: 1px solid #aaaaaa; }
-  .forecast-time { font-family: "Vollkorn SC", serif; font-size: 9px; font-weight: 600; letter-spacing: 2px; }
-  .forecast-icon { width: 32px; height: 32px; margin: 5px auto 3px; display: block; }
-  .forecast-icon svg { display: block; width: 100%; height: 100%; }
-  .forecast-temp { font-size: 24px; font-weight: 500; line-height: 1; }
-  .forecast-cond { font-style: italic; font-size: 11px; color: #4a4a4a; margin-top: 3px; }
+.weather-details { margin-top: 16px; font-style: italic; font-size: 14px; line-height: 1.8; }
+.weather-details strong { font-style: normal; font-family: “Vollkorn SC”, serif; font-size: 9px; font-weight: 600; letter-spacing: 2px; margin-right: 5px; }
 
-  .weather-details { margin-top: 16px; font-style: italic; font-size: 14px; line-height: 1.8; }
-  .weather-details strong { font-style: normal; font-family: "Vollkorn SC", serif; font-size: 9px; font-weight: 600; letter-spacing: 2px; margin-right: 5px; }
-
-  .news-item { padding: 10px 0; border-bottom: 1px solid #cfc8b8; display: -webkit-flex; display: flex; -webkit-align-items: baseline; align-items: baseline; }
-  .news-item:last-child { border-bottom: none; }
-  .news-time { font-family: "Vollkorn SC", serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; -webkit-flex: 0 0 46px; flex: 0 0 46px; margin-right: 14px; }
-  .news-title { font-size: 15px; line-height: 1.4; -webkit-flex: 1; flex: 1; }
-  .muted { font-style: italic; color: #4a4a4a; font-size: 14px; }
-  .error { font-style: italic; color: #0a0a0a; font-size: 13px; }
+.news-item { padding: 10px 0; border-bottom: 1px solid #cfc8b8; display: -webkit-flex; display: flex; -webkit-align-items: baseline; align-items: baseline; }
+.news-item:last-child { border-bottom: none; }
+.news-time { font-family: “Vollkorn SC”, serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; -webkit-flex: 0 0 46px; flex: 0 0 46px; margin-right: 14px; }
+.news-title { font-size: 15px; line-height: 1.4; -webkit-flex: 1; flex: 1; }
+.muted { font-style: italic; color: #4a4a4a; font-size: 14px; }
+.error { font-style: italic; color: #0a0a0a; font-size: 13px; }
 </style>
+
 </head>
 <body>
-
-<div class="status-bar">
-  <div class="left"><span id="masthead-week">SEM —</span></div>
-  <div class="right">
-    <span id="masthead-clock">--:--</span>
-    <span>87% <span class="battery"><span class="battery-fill"></span></span></span>
-  </div>
-</div>
 
 <div class="masthead">
   <div class="masthead-date" id="masthead-date">— —</div>
@@ -194,14 +172,17 @@
       </div>
     </div>
 
-    <div class="forecast" id="forecast">
-      <div class="forecast-col"><div class="forecast-time">—</div><div class="forecast-icon"></div><div class="forecast-temp">—°</div><div class="forecast-cond">—</div></div>
-      <div class="forecast-col"><div class="forecast-time">—</div><div class="forecast-icon"></div><div class="forecast-temp">—°</div><div class="forecast-cond">—</div></div>
-      <div class="forecast-col"><div class="forecast-time">—</div><div class="forecast-icon"></div><div class="forecast-temp">—°</div><div class="forecast-cond">—</div></div>
-      <div class="forecast-col"><div class="forecast-time">—</div><div class="forecast-icon"></div><div class="forecast-temp">—°</div><div class="forecast-cond">—</div></div>
-    </div>
+```
+<div class="forecast" id="forecast">
+  <div class="forecast-col"><div class="forecast-time">—</div><div class="forecast-icon"></div><div class="forecast-temp">—°</div><div class="forecast-cond">—</div></div>
+  <div class="forecast-col"><div class="forecast-time">—</div><div class="forecast-icon"></div><div class="forecast-temp">—°</div><div class="forecast-cond">—</div></div>
+  <div class="forecast-col"><div class="forecast-time">—</div><div class="forecast-icon"></div><div class="forecast-temp">—°</div><div class="forecast-cond">—</div></div>
+  <div class="forecast-col"><div class="forecast-time">—</div><div class="forecast-icon"></div><div class="forecast-temp">—°</div><div class="forecast-cond">—</div></div>
+</div>
 
-    <div class="weather-details" id="weather-details"></div>
+<div class="weather-details" id="weather-details"></div>
+```
+
   </div>
 
   <div class="col-news">
@@ -379,8 +360,6 @@ function updateClocks(){
   document.getElementById('time-la').innerHTML     = fmtTime(n,'America/Los_Angeles');
   document.getElementById('date-la').textContent   = fmtDate(n,'America/Los_Angeles');
   document.getElementById('masthead-date').innerHTML = buildMasthead(n);
-  document.getElementById('masthead-week').textContent = 'SEM ' + getISOWeek(n);
-  document.getElementById('masthead-clock').textContent = fmtTimeShort(n,'Europe/Paris');
 }
 updateClocks(); setInterval(updateClocks, 1000);
 
@@ -558,5 +537,6 @@ function fetchNews(){
 }
 fetchNews(); setInterval(fetchNews, 5*60*1000);
 </script>
+
 </body>
 </html>
